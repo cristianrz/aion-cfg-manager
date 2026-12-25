@@ -1,0 +1,25 @@
+/nologo
+/noconfig
+/target:winexe
+/platform:anycpu
+/optimize+
+/r:System.dll
+/r:System.Core.dll
+/r:System.Drawing.dll
+/r:System.Windows.Forms.dll
+/resource:"starter\Claude's choice\SystemOptionGraphics.cfg","profile/Claude's choice/SystemOptionGraphics.cfg"
+/resource:"starter\Claude's choice\note.txt","profile/Claude's choice/note.txt"
+/resource:"starter\Claude's choice\system.cfg","profile/Claude's choice/system.cfg"
+/resource:"starter\Conax\SystemOptionGraphics.cfg","profile/Conax/SystemOptionGraphics.cfg"
+/resource:"starter\Conax\note.txt","profile/Conax/note.txt"
+/resource:"starter\Conax\system.cfg","profile/Conax/system.cfg"
+/resource:"starter\Max FPS\SystemOptionGraphics.cfg","profile/Max FPS/SystemOptionGraphics.cfg"
+/resource:"starter\Max FPS\note.txt","profile/Max FPS/note.txt"
+/resource:"starter\Max FPS\system.cfg","profile/Max FPS/system.cfg"
+/resource:"starter\Minecraft mode\SystemOptionGraphics.cfg","profile/Minecraft mode/SystemOptionGraphics.cfg"
+/resource:"starter\Minecraft mode\note.txt","profile/Minecraft mode/note.txt"
+/resource:"starter\Minecraft mode\system.cfg","profile/Minecraft mode/system.cfg"
+/resource:"starter\Vanilla\SystemOptionGraphics.cfg","profile/Vanilla/SystemOptionGraphics.cfg"
+/resource:"starter\Vanilla\note.txt","profile/Vanilla/note.txt"
+/resource:"starter\Vanilla\system.cfg","profile/Vanilla/system.cfg"
+src\*.cs

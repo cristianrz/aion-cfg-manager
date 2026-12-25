@@ -1,0 +1,1 @@
+Test: Claude's choice with textures, sky and reflections from the default sliders.

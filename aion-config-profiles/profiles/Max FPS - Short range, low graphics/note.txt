@@ -1,0 +1,1 @@
+Fastest profile we measured: about 130 FPS at the dummies and 77 in the crowd. Object range near, graphics low, no skill effects.
